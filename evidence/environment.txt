@@ -1,0 +1,5 @@
+Python: 3.12.16
+System: Linux x86_64
+ping executable: not available
+Scope: localhost only; no physical device or external network checks.
+GitHub Actions configuration included but not executed on GitHub.
