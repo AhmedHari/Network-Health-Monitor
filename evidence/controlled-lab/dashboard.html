@@ -1,0 +1,23 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Network Health Monitor</title><meta name="color-scheme" content="light">
+<style>
+*{box-sizing:border-box} body{margin:0;background:#f4f6f9;color:#182735;font:15px/1.5 system-ui,sans-serif}
+header{background:#132a41;color:#fff;padding:26px 5%} h1{margin:0;font-size:25px} header p{margin:5px 0 0;color:#cbd7e4}
+main{max-width:1250px;margin:0 auto;padding:25px 4%} .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px}
+.stat,section{background:white;border:1px solid #dce3ea;border-radius:10px;padding:18px} .stat b{display:block;font-size:30px}
+.stat span,small{color:#5b6b79} section{margin-top:22px} h2{font-size:18px;margin:0 0 13px}
+.scroll{overflow-x:auto} table{border-collapse:collapse;width:100%;text-align:left;font-size:13px} th,td{padding:11px 10px;border-bottom:1px solid #e4e9ef;vertical-align:top}
+th{background:#edf1f5;font-weight:650;white-space:nowrap} small{display:block} .pill{display:inline-block;padding:3px 8px;border-radius:12px;font-size:12px;font-weight:700;white-space:nowrap}
+.up{background:#dbf4e6;color:#11623b} .down{background:#ffe4e4;color:#9b2525} .unknown{background:#fdecce;color:#80500d}
+footer{color:#5b6b79;font-size:12px;margin:20px 0} a{color:#236297}
+</style></head><body><header><h1>Network Health Monitor</h1>
+<p>Local monitoring · Latest observed check results</p></header><main>
+<div class="stats"><div class="stat"><span>Targets observed</span><b>3</b></div>
+<div class="stat"><span>UP</span><b>2</b></div>
+<div class="stat"><span>DOWN</span><b>0</b></div>
+<div class="stat"><span>UNKNOWN</span><b>1</b></div>
+<div class="stat"><span>Open incidents</span><b>0</b></div></div>
+<section><h2>Latest checks</h2><div class="scroll"><table><thead><tr><th>Target</th><th>Check</th><th>Status</th><th>Time / RTT</th><th>Loss</th><th>Checked at (UTC)</th><th>Detail</th></tr></thead><tbody><tr><td><strong>Controlled TCP listener</strong><small>127.0.0.1:41005</small></td><td>TCP</td><td><span class="pill up">UP</span></td><td>0.23 ms</td><td>—</td><td>2026-12-26T00:58:32.980+00:00</td><td>TCP connection established</td></tr><tr><td><strong>Local hostname resolution</strong><small>localhost</small></td><td>DNS</td><td><span class="pill up">UP</span></td><td>3.84 ms</td><td>—</td><td>2026-12-26T00:58:32.975+00:00</td><td>Resolved: 127.0.0.1, ::1</td></tr><tr><td><strong>Loopback ICMP</strong><small>127.0.0.1</small></td><td>PING</td><td><span class="pill unknown">UNKNOWN</span></td><td>—</td><td>—</td><td>2026-12-26T00:58:32.971+00:00</td><td>ping utility not installed</td></tr></tbody></table></div></section>
+<section><h2>Recent incidents</h2><div class="scroll"><table><thead><tr><th>Target</th><th>Status</th><th>Opened (UTC)</th><th>Resolved (UTC)</th><th>Initial finding</th></tr></thead><tbody><tr><td>Controlled TCP listener</td><td><span class="pill up">RESOLVED</span></td><td>2026-12-26T00:58:32.977+00:00</td><td>2026-12-26T00:58:32.980+00:00</td><td>ConnectionRefusedError: [Errno 111] Connection refused</td></tr></tbody></table></div></section>
+<footer>ICMP loss and RTT only apply to ping. TCP/DNS time is elapsed check time. UP is not proof an entire device or application is healthy. Refresh manually for updates. All timestamps UTC.</footer></main></body></html>
